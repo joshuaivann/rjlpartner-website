@@ -1,0 +1,302 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#manifesto {
+    position: relative; /* Membuat elemen ini sebagai konteks tumpukan untuk pseudo-element */
+    max-width: 100%;
+    max-height: 100%;
+    background-size: cover;
+    background-position: center; /* Atur posisi background agar bagian atas terlihat */
+    color: #333;
+    text-align: center;   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10% 0;
+    font-family: 'Montserrat', sans-serif; /* Terapkan Montserrat */
+    margin-top: 6%;
+}
+
+#manifesto::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0; /* Menutupi seluruh elemen induk */
+    background-color: rgba(0, 0, 0, 0.5); /* Hitam dengan opasitas 50% */
+    z-index: 1; /* Position the overlay behind the text */
+    overflow: hidden;
+}
+
+#manifesto h1, #manifesto p {
+    position: relative; /* Pastikan elemen teks berada di atas overlay */
+    z-index: 2; /* Z-index lebih tinggi dari pseudo-element */
+}
+
+.container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+#manifesto h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 40px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif; /* Terapkan Montserrat */
+
+}
+
+#manifesto p {
+    max-width: 800px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-size: 18px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: 'Montserrat', sans-serif; /* Terapkan Montserrat */
+    font-weight: 500;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* General button styles */
+.buttons button {
+    padding: 10px 20px; /* Adjust padding to increase button size */
+    font-size: 16px; /* Font size */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer on hover */
+    transition: all 0.3s ease; /* Smooth transition on hover */
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* "Contact Us" button */
+.buttons button:first-child {
+    background-color: #F0BE28; /* Yellow background */
+    color: #000; /* Black text */
+    border: 2px solid #F0BE28; /* Yellow border */
+}
+
+/* "Learn More" button */
+.buttons button:last-child {
+     background-color: transparent;
+    color: #fcb72b; /* Yellow text */
+    border: 2px solid #F0BE28; /* Yellow border */
+}
+
+/* Hover effect for both buttons */
+.buttons button:hover {
+    opacity: 0.8; /* Slight opacity on hover */
+}
+
+
+
+@media (max-width: 768px) {
+    #manifesto {
+        padding-top: 100px; /* Adjust this value based on the height of your header */
+    }
+
+    #manifesto h1 {
+        font-size: 28px; /* Adjust font size for mobile */
+    }
+
+    #manifesto p {
+        font-size: 16px; /* Adjust font size for mobile */
+        padding: 0 10px; /* Add some padding for better readability */
+    }
+
+    .buttons {
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: center; /* Center align buttons */
+        width: 100%;
+    }
+
+    .buttons button {
+        width: 80%; /* Make buttons wider to fit the screen */
+        margin-bottom: 10px; /* Add space between buttons */
+    }
+}
+
+
+
+#what-we-do {
+    padding: 45px 55px;
+    text-align: left;
+    background-color: white;
+}
+
+#what-we-do h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 40px;
+    text-align: left;
+    padding-left: 5%;
+    font-family: "Montserrat", Montserrat;
+    scroll-margin-top: 80px; 
+}
+
+#what-we-do > p {
+    font-size: 15px;
+    color: #000;
+    line-height: 1.6;
+    text-align: left;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-family: "PT Serif Caption", serif;
+    font-weight: 500;
+}
+
+
+
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    margin: 3% 5% 7% ;
+}
+
+.service {
+    background-color: #fff;
+    color: #000;
+    border: 5px solid #F0BE28;
+    padding: 20px 20px 5px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+
+
+.service h3 {
+    font-size: 24px;
+    color: #e5b301;
+    margin-bottom: 10px;
+}
+
+
+
+.service-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.service-column li {
+    display: flex; /* Menggunakan flexbox untuk membuat gambar dan teks dalam satu baris */
+    align-items: flex-start; /* Membuat gambar dan teks sejajar secara vertikal */
+    margin-bottom: 15px;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    padding-left: 0;
+    font-weight: 500;
+}
+
+.service-column li img {
+    width: 20px; /* Ukuran gambar disesuaikan */
+    height: auto;
+    margin-right: 20px; /* Jarak antara gambar dan teks */
+    padding-top: 3px;
+}
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#wealth-advisor h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+#wealth-advisor .container1 > p {
+    font-size: 18px;
+    /* color: #555; */
+    color: #000;
+    line-height: 1.6;
+    text-align: left;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-family: 'Poppins', serif;
+
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-left: 6%;
+    margin-top: 50px;
+}
+
+
+.service-item h3 {
+    color: #F0BE28; /* Golden color */
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.service-item p {
+    color: #000;
+    font-weight: 500;
+    line-height: 1.5;
+    font-size: 14px !important;
+    font-family: "Montserrat", Montserrat !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr; /* Single column for mobile devices */
+        gap: 15px;
+    }
+
+    #wealth-advisor h1 {
+        font-size: 2em; /* Smaller font size for mobile */
+    }
+
+    #wealth-advisor p {
+        font-size: 1em; /* Smaller font size for mobile */
+    }
+}
+
+
+
+/*background-image: url("..img/sicon/what.svg");*/
+
+@media screen and (max-width: 768px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.fade-out {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* For fade-in effect when loading the page */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

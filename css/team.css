@@ -1,0 +1,278 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Team  */
+
+#team {
+  background: #fff;
+  padding: 60px 0;
+  text-align: center;
+}
+
+#team h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000;
+  text-align: left;
+  margin-left: 100px;
+  margin-top: 5%;
+   font-family: 'Montserrat', Montserrat !important;
+   text-align: center;
+}
+
+#team p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 100%; /* Limit width for better text alignment */
+  text-align: left;
+ margin-left: 100px; /* Center text and add space below */
+ font-family: 'Montserrat', Montserrat !important;
+}
+
+.info {
+  padding-bottom: 10px;
+
+}
+
+.team-member {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  margin: 20px;
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.2s;
+  cursor: pointer;
+  display: inline-block; /* Keeps the boxes in line */
+}
+
+.team-member:hover {
+  transform: translateY(-10px);
+}
+
+.team-member img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  padding-bottom: 10px;
+}
+ 
+.team-member h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: black;
+  font-family: 'Montserrat', Montserrat !important;
+}
+
+.team-member h2 {
+  font-size: 11px;
+  margin-bottom: 10px;
+  color: black;
+  font-family: 'Montserrat', Montserrat !important;
+}
+
+.team-member p {
+  font-size: 14px;
+  color: #555;
+  font-family: 'Montserrat', Montserrat !important;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social-icons a {
+  color: #f39c12;
+  font-size: 1.2em;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #0073e6;
+}
+
+
+
+.popup {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.popup-content {
+  display: flex;
+  width: 90vw; /* Adjust as needed */
+  height: 80vh; /* Adjust as needed */
+  max-width: 1000px; /* Adjust as needed */
+  max-height: 600px; /* Adjust as needed */
+  margin: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  padding-top: 45px;
+
+  gap: 30px;
+}
+
+/* Bagian kiri: image */
+.popup-left {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Konten di tengah */
+  justify-content: flex-start; /* Konten di atas */
+  margin-left: 2%;
+ 
+}
+
+/* Bagian kiri: image */
+.popup-left img {
+  width: 100%;
+  height: auto;
+  max-width: 300px; /* Adjust as needed */
+  border-radius: 8px;
+}
+.popup-text {
+   text-align: left;
+  margin-top: 10px;
+  width: 100%; /* Lebar penuh untuk sentralisasi */
+ color: black;
+ font-family: 'Montserrat', Montserrat !important;
+}
+
+.popup-text h3{
+   margin: 5px 0;
+  font-size: 1.25rem; /* Sesuaikan ukuran */
+  font-family: 'Montserrat', Montserrat !important;
+  font-weight: bold;
+}
+.popup-text h2 {
+  margin: 5px 0;
+  font-size: 1.15rem; /* Sesuaikan ukuran */
+  font-family: 'Montserrat', Montserrat !important;
+}
+
+/* Bagian kanan: text */
+.popup-right {
+  flex: 2;
+  /* margin-left: -25%; */
+  overflow-y: auto;
+  margin-right: 5%;
+}
+
+.popup-right h3 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+}
+
+
+.popup-right h2 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.popup-right p {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify; /* Membuat paragraf lebih rapi */
+  white-space: pre-wrap; /* Mempertahankan format spasi */
+}
+
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  #team {
+    padding-top: 100px; /* Tambahkan padding di bagian atas agar teks tidak tertutup navbar */
+  }
+
+  #team h1 {
+    font-size: 24px;
+    text-align: center;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0; /* Atur margin agar tidak menambah jarak yang tidak perlu */
+    font-family: 'Montserrat', Montserrat !important;
+  }
+
+  #team p {
+    font-size: 14px;
+    max-width: 90%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+    font-family: 'Montserrat', Montserrat !important;
+  }
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+
+    .popup-content {
+    flex-direction: column;
+    width: 80%; /* Mengurangi lebar popup di mobile */
+    height: 80%; /* Biarkan tinggi mengikuti konten */
+    padding: 10px; /* Kurangi padding untuk menyesuaikan dengan layar kecil */
+    margin-top: 25%; /* Tambahkan margin top */
+    max-height: 80vh; /* Batasi tinggi popup agar tidak tertutup di layar kecil */
+  }
+
+  .popup-left img {
+    width: 70%; /* Kurangi ukuran gambar di mobile */
+    margin: 10px auto;
+  }
+
+  .popup-text {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .popup-right {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: justify;
+    padding: 10px;
+  }
+
+  .popup-right h3,
+  .popup-right h2 {
+    text-align: center;
+  }
+
+  .popup-right p {
+    text-align: justify;
+  }
+
+  .close {
+    top: 10px;
+    right: 10px;
+    font-size: 1.2rem;
+  }
+}

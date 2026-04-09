@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#main-footer {
+    background-color: #f4c207;
+    padding-top: 40px;
+    color: #333;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Menyelaraskan logo dan teks ke tengah */
+    justify-content: flex-start;
+    margin-right: 40px;
+    margin-left: 40px;
+}
+
+.footer-left .footer-logo {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 10px;
+}
+
+.footer-left p {
+    font-size: 14px;
+    color: #333;
+    text-align: left; /* Agar teks juga berada di tengah */
+    font-weight: bold;
+}
+
+.footer-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-nav {
+    list-style: none;
+    width: 100%;
+}
+
+.footer-nav li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center; /* Sejajarkan gambar dan teks secara vertikal */
+    padding-bottom: 5px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-nav li:last-child {
+    border-bottom: none;
+}
+
+.footer-nav li a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    transition: color 0.3s, text-decoration 0.3s;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.footer-nav li a:hover {
+    color: #000;
+   
+}
+
+.footer-nav li img {
+    width: 15px;
+    height: 20px;
+    display: inline-block;
+}
+
+.footer-right {
+    flex: 1;
+    text-align: left;
+    margin-right: 40px;
+    margin-left: 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-right p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.subscribe-form input {
+    padding: 10px;
+    width: 200px;
+    border: none;
+    border-radius: 25px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.subscribe-form button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #000;
+}
+
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #000;
+    color: #fff;
+    font-size: 0.9em;
+    margin-top: 20px;
+}
+
+
+/* Responsif untuk Mobile */
+@media screen and (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-left, .footer-center, .footer-right {
+        flex: none;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .footer-right {
+        text-align: center;
+    }
+
+    .subscribe-form input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .subscribe-form button {
+        width: 100%;
+    }
+}
